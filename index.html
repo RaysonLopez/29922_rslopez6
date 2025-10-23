@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<title>Aplicación de Tecnologías Web</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+		<link rel="stylesheet" href="css/bootstrap-theme.min.css">
+		<link rel="stylesheet" href="css/main.css">
+	</head>
+	<body>
+		<header class="brand-header">
+			<div class="layout-fixed brand-inner">
+				<img src="img/espe_logo.png" alt="Logo ESPE" class="logo-image">
+			</div>
+		</header>
+
+	<nav class="main-menu">
+		<div class="layout-fixed menu-links">
+			<a href="#" data-toggle="modal" data-target="#registroModal" id="registroLink">Formulario Registro</a>
+			<a href="#" data-toggle="modal" data-target="#productoModal" id="productoLink">Formulario Producto</a>
+		</div>
+	</nav>	<main>
+		<section class="layout-fixed espe-main" id="inicio">
+			<div class="espe-main-inner">
+				<aside class="espe-sidebar">
+					<button class="espe-btn" data-toggle="modal" data-target="#loginModal">LOGIN</button>
+					<button class="espe-btn" data-toggle="modal" data-target="#matriculaModal">MATRÍCULA</button>
+				</aside>
+				<article class="espe-board">
+					<h2>Aplicación de Tecnologías WEB</h2>
+					<p>Estudiante: Rayson Steve Lopez De La Cruz</p>
+					<p>NRC: 29922</p>
+					<p class="fecha">Fecha: 01/06/2021</p>
+				</article>
+				<div class="espe-video">
+					<video width="640" height="360" autoplay muted loop playsinline>
+						<source src="video/video_espe.mp4" type="video/mp4">
+						Tu navegador no soporta la reproducción de video.
+					</video>
+				</div>
+			</div>
+		</section>
+	</main>
+
+		<div class="contact-link-bar layout-fixed">
+			<a href="#" data-toggle="modal" data-target="#contactoModal">Contacto</a>
+		</div>
+
+		<div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel">
+			<div class="modal-dialog" role="document">
+				<div class="modal-content">
+					<div class="modal-header">
+						<button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+						<h4 class="modal-title" id="loginModalLabel">Acceso de Usuarios</h4>
+					</div>
+					<div class="modal-body">
+						<ul class="nav nav-tabs" role="tablist">
+							<li role="presentation" class="active"><a href="#tabLogin" aria-controls="tabLogin" role="tab" data-toggle="tab">Iniciar Sesión</a></li>
+							<li role="presentation"><a href="#tabRegistro" aria-controls="tabRegistro" role="tab" data-toggle="tab">Registrarse</a></li>
+						</ul>
+
+						<div class="tab-content" style="margin-top:15px;">
+							<div role="tabpanel" class="tab-pane active" id="tabLogin">
+								<form class="form" action="#" method="post">
+									<div class="form-group">
+										<label for="usuarioLogin">Usuario</label>
+										<input type="text" class="form-control" id="usuarioLogin" placeholder="Usuario">
+									</div>
+									<div class="form-group">
+										<label for="passwordLogin">Contraseña</label>
+										<input type="password" class="form-control" id="passwordLogin" placeholder="Contraseña">
+									</div>
+									<button type="submit" class="btn btn-primary">Ingresar</button>
+								</form>
+							</div>
+							<div role="tabpanel" class="tab-pane" id="tabRegistro">
+								<form name="FormLoginAvanzado" id="FormLoginAvanzado" class="form" action="#" method="post">
+									<div class="form-group">
+										<label for="nombreRegistro">Nombre</label>
+										<input type="text" class="form-control" id="nombreRegistro" placeholder="Nombre completo" required>
+									</div>
+									<div class="form-group">
+										<label for="apellidoRegistro">Apellido</label>
+										<input type="text" class="form-control" id="apellidoRegistro" placeholder="Apellido" required>
+									</div>
+									<div class="form-group">
+										<label for="emailRegistro">Correo Electrónico</label>
+										<input type="email" class="form-control" id="emailRegistro" placeholder="usuario@correo.com" required>
+									</div>
+									<div class="form-group">
+										<label for="telefonoRegistro">Teléfono</label>
+										<input type="tel" class="form-control" id="telefonoRegistro" placeholder="0999999999" required>
+									</div>
+									<div class="form-group">
+										<label for="passwordRegistro">Contraseña</label>
+										<input type="password" class="form-control" id="passwordRegistro" required>
+									</div>
+									<div class="form-group">
+										<label for="confirmPasswordRegistro">Confirmar Contraseña</label>
+										<input type="password" class="form-control" id="confirmPasswordRegistro" required>
+									</div>
+									<button type="submit" class="btn btn-success">Crear Cuenta</button>
+								</form>
+							</div>
+						</div>
+					</div>
+					<div class="modal-footer">
+						<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+					</div>
+				</div>
+			</div>
+	</div>
+
+	<!-- Modal de Formulario de Registro -->
+	<div class="modal fade" id="registroModal" tabindex="-1" role="dialog" aria-labelledby="registroModalLabel">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title" id="registroModalLabel">Formulario de Dirección de Envío</h4>
+				</div>
+				<div class="modal-body">
+					<div class="panel panel-default" id="registroSection">
+						<div class="panel-heading">
+							<h3 class="panel-title">Dirección de Envío</h3>
+						</div>
+						<div class="panel-body">
+							<form id="formEnvio" class="form-horizontal" action="#" method="post">
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="nombreEnvio">Nombre Completo</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="nombreEnvio" placeholder="Nombre y apellido" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="direccionEnvio">Dirección</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="direccionEnvio" placeholder="Calle Principal y Nro." required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="ciudadEnvio">Ciudad</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="ciudadEnvio" placeholder="Ciudad" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="telefonoEnvio">Teléfono</label>
+									<div class="col-sm-9">
+										<input type="tel" class="form-control" id="telefonoEnvio" placeholder="0999999999" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<div class="col-sm-offset-3 col-sm-9">
+										<div class="checkbox">
+											<label>
+												<input type="checkbox" id="entregaPropietario"> Entrega al Propietario
+											</label>
+										</div>
+										<div class="checkbox">
+											<label>
+												<input type="checkbox" id="entregaTercero"> Entrega a un Tercero
+											</label>
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<div class="col-sm-offset-3 col-sm-9">
+										<button type="submit" class="btn btn-success" id="enviarDatos" disabled>Enviar Datos</button>
+									</div>
+								</div>
+							</form>
+						</div>
+					</div>
+
+					<div class="panel panel-info hidden" id="confidencialSection">
+						<div class="panel-heading">
+							<h3 class="panel-title">Información Confidencial</h3>
+						</div>
+						<div class="panel-body">
+							<form class="form-horizontal" action="#" method="post">
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="cedulaTercero">Documento de Identidad</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="cedulaTercero" placeholder="1723456789">
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="nombreTercero">Nombre del Autorizado</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="nombreTercero" placeholder="Nombre completo">
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="relacionTercero">Relación</label>
+									<div class="col-sm-9">
+										<select class="form-control" id="relacionTercero">
+											<option value="">Seleccione</option>
+											<option value="familiar">Familiar</option>
+											<option value="amigo">Amigo</option>
+											<option value="compañero">Compañero de trabajo</option>
+											<option value="otro">Otro</option>
+										</select>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="observacionesTercero">Observaciones</label>
+									<div class="col-sm-9">
+										<textarea class="form-control" id="observacionesTercero" rows="3" placeholder="Detalles adicionales"></textarea>
+									</div>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Modal de Gestión de Producto -->
+	<div class="modal fade" id="productoModal" tabindex="-1" role="dialog" aria-labelledby="productoModalLabel">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title" id="productoModalLabel">Gestión de Productos</h4>
+				</div>
+				<div class="modal-body">
+					<form name="FormProducto" id="FormProducto" class="form-horizontal" action="#" method="post">
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="codigoProducto">Código</label>
+							<div class="col-sm-9">
+								<input type="text" class="form-control" id="codigoProducto" placeholder="SKU-0001" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="nombreProducto">Nombre</label>
+							<div class="col-sm-9">
+								<input type="text" class="form-control" id="nombreProducto" placeholder="Nombre del producto" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="precioProducto">Precio</label>
+							<div class="col-sm-9">
+								<input type="number" class="form-control" id="precioProducto" placeholder="100.00" min="0" step="0.01" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="stockProducto">Stock</label>
+							<div class="col-sm-9">
+								<input type="number" class="form-control" id="stockProducto" placeholder="10" min="0" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="categoriaProducto">Categoría</label>
+							<div class="col-sm-9">
+								<select class="form-control" id="categoriaProducto" required>
+									<option value="">Seleccione</option>
+									<option value="electronica">Electrónica</option>
+									<option value="hogar">Hogar</option>
+									<option value="vestimenta">Vestimenta</option>
+									<option value="otros">Otros</option>
+								</select>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="descripcionProducto">Descripción</label>
+							<div class="col-sm-9">
+								<textarea class="form-control" id="descripcionProducto" rows="3" placeholder="Breve descripción del producto"></textarea>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="estadoProducto">Estado</label>
+							<div class="col-sm-9">
+								<select class="form-control" id="estadoProducto" required>
+									<option value="">Seleccione</option>
+									<option value="activo">Activo</option>
+									<option value="inactivo">Inactivo</option>
+									<option value="sin_stock">Sin stock</option>
+								</select>
+							</div>
+						</div>
+						<div class="form-group">
+							<div class="col-sm-offset-3 col-sm-9">
+								<button type="submit" class="btn btn-primary">Guardar Producto</button>
+								<button type="button" class="btn btn-default" id="btnLimpiarProducto">Borrar datos</button>
+							</div>
+						</div>
+					</form>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Modal de Contacto -->
+	<div class="modal fade" id="contactoModal" tabindex="-1" role="dialog" aria-labelledby="contactoModalLabel">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title" id="contactoModalLabel">Formulario de Contacto</h4>
+				</div>
+				<div class="modal-body">
+					<form name="FormContacto" id="FormContacto" class="form-horizontal" action="#" method="post" onsubmit="return validar(event);">
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="nombres">Nombres</label>
+							<div class="col-sm-9">
+								<input type="text" class="form-control" id="nombres" placeholder="Nombres" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="apellidos">Apellidos</label>
+							<div class="col-sm-9">
+								<input type="text" class="form-control" id="apellidos" placeholder="Apellidos" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="correo">Correo electrónico</label>
+							<div class="col-sm-9">
+								<input type="email" class="form-control" id="correo" placeholder="usuario@correo.com" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="telefono">Teléfono</label>
+							<div class="col-sm-9">
+								<input type="tel" class="form-control" id="telefono" placeholder="0999999999" required>
+							</div>
+						</div>
+						<div class="form-group">
+							<label class="col-sm-3 control-label" for="mensaje">Mensaje</label>
+							<div class="col-sm-9">
+								<textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntanos más sobre tu consulta" required></textarea>
+							</div>
+						</div>
+						<div class="form-group">
+							<div class="col-sm-offset-3 col-sm-9">
+								<input type="button" class="btn btn-primary" id="btnEnviarContacto" value="Enviar">
+								<button type="reset" class="btn btn-default">Limpiar</button>
+							</div>
+						</div>
+					</form>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Modal de Matrícula -->
+	<div class="modal fade" id="matriculaModal" tabindex="-1" role="dialog" aria-labelledby="matriculaModalLabel">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title" id="matriculaModalLabel">Formulario de Matrícula</h4>
+				</div>
+				<div class="modal-body">
+					<div class="panel panel-primary">
+						<div class="panel-heading">
+							<h3 class="panel-title">Información del Estudiante</h3>
+						</div>
+						<div class="panel-body">
+							<form name="FormMatricula" id="FormMatricula" class="form-horizontal" action="#" method="post">
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="cedulaMatricula">Cédula / Pasaporte</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="cedulaMatricula" placeholder="1234567890" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="nombresMatricula">Nombres</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="nombresMatricula" placeholder="Nombres completos" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="apellidosMatricula">Apellidos</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control" id="apellidosMatricula" placeholder="Apellidos completos" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="emailMatricula">Correo Institucional</label>
+									<div class="col-sm-9">
+										<input type="email" class="form-control" id="emailMatricula" placeholder="estudiante@espe.edu.ec" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="telefonoMatricula">Teléfono</label>
+									<div class="col-sm-9">
+										<input type="tel" class="form-control" id="telefonoMatricula" placeholder="0999999999" required>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="carreraMatricula">Carrera</label>
+									<div class="col-sm-9">
+										<select class="form-control" id="carreraMatricula" required>
+											<option value="">Seleccione una carrera</option>
+											<option value="sistemas">Ingeniería en Tecnologías de la Información</option>
+											<option value="software">Ingeniería en Software</option>
+											<option value="electronica">Ingeniería Electrónica</option>
+											<option value="mecatronica">Ingeniería Mecatrónica</option>
+											<option value="civil">Ingeniería Civil</option>
+											<option value="mecanica">Ingeniería Mecánica</option>
+										</select>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="nivelMatricula">Nivel</label>
+									<div class="col-sm-9">
+										<select class="form-control" id="nivelMatricula" required>
+											<option value="">Seleccione el nivel</option>
+											<option value="1">Primer Nivel</option>
+											<option value="2">Segundo Nivel</option>
+											<option value="3">Tercer Nivel</option>
+											<option value="4">Cuarto Nivel</option>
+											<option value="5">Quinto Nivel</option>
+											<option value="6">Sexto Nivel</option>
+											<option value="7">Séptimo Nivel</option>
+											<option value="8">Octavo Nivel</option>
+											<option value="9">Noveno Nivel</option>
+											<option value="10">Décimo Nivel</option>
+										</select>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="periodoMatricula">Período Académico</label>
+									<div class="col-sm-9">
+										<select class="form-control" id="periodoMatricula" required>
+											<option value="">Seleccione el período</option>
+											<option value="2025-1">2025-1 (Enero - Mayo)</option>
+											<option value="2025-2">2025-2 (Mayo - Septiembre)</option>
+											<option value="2025-3">2025-3 (Septiembre - Enero)</option>
+										</select>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="modalidadMatricula">Modalidad</label>
+									<div class="col-sm-9">
+										<div class="radio">
+											<label>
+												<input type="radio" name="modalidad" id="presencial" value="presencial" required> Presencial
+											</label>
+										</div>
+										<div class="radio">
+											<label>
+												<input type="radio" name="modalidad" id="semipresencial" value="semipresencial"> Semipresencial
+											</label>
+										</div>
+										<div class="radio">
+											<label>
+												<input type="radio" name="modalidad" id="distancia" value="distancia"> A Distancia
+											</label>
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-sm-3 control-label" for="observacionesMatricula">Observaciones</label>
+									<div class="col-sm-9">
+										<textarea class="form-control" id="observacionesMatricula" rows="3" placeholder="Comentarios adicionales (opcional)"></textarea>
+									</div>
+								</div>
+								<div class="form-group">
+									<div class="col-sm-offset-3 col-sm-9">
+										<div class="checkbox">
+											<label>
+												<input type="checkbox" id="aceptoTerminos" required> Acepto los términos y condiciones de matrícula
+											</label>
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<div class="col-sm-offset-3 col-sm-9">
+										<button type="submit" class="btn btn-primary btn-lg">Confirmar Matrícula</button>
+										<button type="reset" class="btn btn-default">Limpiar Formulario</button>
+									</div>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="js/vendor/jquery-1.11.0.min.js"></script>
+	<script src="js/vendor/bootstrap.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>
